@@ -10,15 +10,15 @@ Now a temp layer is created with all the pistes. Convert it to permanent, right 
 
 Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_:
 map_get(hstore_to_map ("other_tags") , 'piste:difficulty')
-other_tags is in format hstore (a format common to PostgreSQL and OSM)
+other_tags is in format hstore (a format common to PostgreSQL and OSM).  
 To update the field use the Field Calculator (abacus button at top of attributes table).
 
 Now fill GRMN_TYPE with:  
 WHEN "GRMN_TYPE_" = 'novice' THEN 'GREEN_TRUNK'  
-WHEN "GRMN_TYPE_" = 'easy' THEN 'BLUE_TRUNK'
-WHEN "GRMN_TYPE_" = 'intermediate' THEN 'RED_TRUNK'
-WHEN "GRMN_TYPE_" = 'advanced' THEN 'BLACK_TRUNK'
-ELSE 'BLUE_TRUNK'
-END
+WHEN "GRMN_TYPE_" = 'easy' THEN 'BLUE_TRUNK'  
+WHEN "GRMN_TYPE_" = 'intermediate' THEN 'RED_TRUNK'  
+WHEN "GRMN_TYPE_" = 'advanced' THEN 'BLACK_TRUNK'  
+ELSE 'BLUE_TRUNK'  
+END  
 
 Delete the field GRMN_TYPE_
