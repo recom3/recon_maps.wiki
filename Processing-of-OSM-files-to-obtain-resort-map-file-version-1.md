@@ -13,7 +13,7 @@ map_get(hstore_to_map ("other_tags") , 'piste:difficulty')
 other_tags is in format hstore (a format common to PostgreSQL and OSM)
 To update the field use the Field Calculator (abacus button at top of attributes table).
 
-Now fill GRMN_TYPE with:
+Now fill GRMN_TYPE with:  
 WHEN "GRMN_TYPE_" = 'novice' THEN 'GREEN_TRUNK'  
 WHEN "GRMN_TYPE_" = 'easy' THEN 'BLUE_TRUNK'
 WHEN "GRMN_TYPE_" = 'intermediate' THEN 'RED_TRUNK'
