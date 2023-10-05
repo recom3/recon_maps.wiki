@@ -25,14 +25,16 @@ Delete the field GRMN_TYPE_
 
 ## Generate POI's
 
-"SKI_CENTER"
-"RESTAURANT_AMERICAN"
-"PARKING"
-"SCHOOL"
-"INFORMATION"
-"BAR"
-"RESTROOM"
-"HOTEL"
-"BANK"
+"SKI_CENTER"  
+"RESTAURANT_AMERICAN"  
+"PARKING"  
+"SCHOOL"  
+"INFORMATION"  
+"BAR"  
+"RESTROOM"  
+"HOTEL"  
+"BANK"  
 
 regexp_match( "other_tags",'amenity')>0
+
+Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_: map_get(hstore_to_map ("other_tags") , 'amenity') other_tags is in format hstore (a format common to PostgreSQL and OSM).
