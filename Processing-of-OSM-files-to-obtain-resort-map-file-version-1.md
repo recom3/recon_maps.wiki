@@ -22,3 +22,17 @@ ELSE 'BLUE_TRUNK'
 END  
 
 Delete the field GRMN_TYPE_
+
+## Generate POI's
+
+"SKI_CENTER"
+"RESTAURANT_AMERICAN"
+"PARKING"
+"SCHOOL"
+"INFORMATION"
+"BAR"
+"RESTROOM"
+"HOTEL"
+"BANK"
+
+regexp_match( "other_tags",'amenity')>0
