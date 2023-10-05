@@ -13,7 +13,8 @@ map_get(hstore_to_map ("other_tags") , 'piste:difficulty')
 other_tags is in format hstore (a format common to PostgreSQL and OSM).  
 To update the field use the Field Calculator (abacus button at top of attributes table).
 
-Now fill GRMN_TYPE with:  
+Now fill GRMN_TYPE with: 
+CASE   
 WHEN "GRMN_TYPE_" = 'novice' THEN 'GREEN_TRUNK'  
 WHEN "GRMN_TYPE_" = 'easy' THEN 'BLUE_TRUNK'  
 WHEN "GRMN_TYPE_" = 'intermediate' THEN 'RED_TRUNK'  
@@ -39,6 +40,7 @@ regexp_match( "other_tags",'amenity')>0
 
 Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_: map_get(hstore_to_map ("other_tags") , 'amenity') other_tags is in format hstore (a format common to PostgreSQL and OSM).
 
+CASE  
 WHEN "GRMN_TYPE_" = 'meeting_point' THEN 'SKI_CENTER'  
 WHEN "GRMN_TYPE_" = 'restaurant' THEN 'RESTAURANT_AMERICAN'  
 WHEN "GRMN_TYPE_" = 'parking' THEN 'PARKING'  
@@ -49,5 +51,6 @@ WHEN "GRMN_TYPE_" = 'bar' THEN 'BAR'
 WHEN "GRMN_TYPE_" = 'toilets' THEN 'RESTROOM'  
 WHEN "GRMN_TYPE_" = 'hotel' THEN 'HOTEL'  
 WHEN "GRMN_TYPE_" = 'bank' THEN 'BANK'  
-ELSE 'BLUE_TRUNK'
+ELSE ''
 END  
+
