@@ -59,4 +59,11 @@ END
 
 ## Generate Areas
 
-regexp_match( "land_use",'winter_sports')>0  
+"WOODS"
+"SCRUB"
+"TUNDRA"
+"URBAN_PARK"
+"SKI_RESORT_RECT"
+
+regexp_match( "land_use",'winter_sports')>0  OR  
+regexp_match( "land_use",'forest')>0
