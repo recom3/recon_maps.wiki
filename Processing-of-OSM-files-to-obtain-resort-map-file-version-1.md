@@ -57,3 +57,6 @@ WHEN "GRMN_TYPE_" = 'bank' THEN 'BANK'
 ELSE ''
 END   
 
+## Generate Areas
+
+regexp_match( "land_use",'winter_sports')>0  
