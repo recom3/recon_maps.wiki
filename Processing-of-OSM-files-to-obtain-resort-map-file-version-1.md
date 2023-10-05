@@ -36,6 +36,7 @@ Delete the field GRMN_TYPE_
 "HOTEL"  
 "BANK"  
 
+Select lines from Layers (normally left bottom screen - Layers) Go to Process menu > Toolbox (CTRL + ALT + T) Now extract all the pistes from the layer to a new layer, in Toolbox > Vectorial selection > Extract by expression, use this expression:
 regexp_match( "other_tags",'amenity')>0
 
 Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_: map_get(hstore_to_map ("other_tags") , 'amenity') other_tags is in format hstore (a format common to PostgreSQL and OSM).
