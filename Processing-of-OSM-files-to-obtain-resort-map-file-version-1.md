@@ -43,14 +43,16 @@ Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to f
 CASE  
 WHEN "GRMN_TYPE_" = 'meeting_point' THEN 'SKI_CENTER'  
 WHEN "GRMN_TYPE_" = 'restaurant' THEN 'RESTAURANT_AMERICAN'  
+WHEN "GRMN_TYPE_" = 'fast_food' THEN 'RESTAURANT_AMERICAN'  
 WHEN "GRMN_TYPE_" = 'parking' THEN 'PARKING'  
 WHEN "GRMN_TYPE_" = 'parking_entrance' THEN 'PARKING'  
 WHEN "GRMN_TYPE_" = 'ski_school' THEN 'SCHOOL'  
 WHEN "GRMN_TYPE_" = 'information' THEN 'INFORMATION'  
 WHEN "GRMN_TYPE_" = 'bar' THEN 'BAR'  
+WHEN "GRMN_TYPE_" = 'cafe' THEN 'BAR'  
 WHEN "GRMN_TYPE_" = 'toilets' THEN 'RESTROOM'  
 WHEN "GRMN_TYPE_" = 'hotel' THEN 'HOTEL'  
 WHEN "GRMN_TYPE_" = 'bank' THEN 'BANK'  
 ELSE ''
-END  
+END   
 
