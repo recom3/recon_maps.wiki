@@ -80,3 +80,9 @@ SKI_RESORT_RECT
 
 ## Encrypt shape files to make them ready for Goggles
 For that use the source file provided in /src folder.  
+
+Insert the new resort info in  
+ReconApps/MapData/resortinfo.db  
+
+For that use the free program:  
+DB Browser for SQLite  
