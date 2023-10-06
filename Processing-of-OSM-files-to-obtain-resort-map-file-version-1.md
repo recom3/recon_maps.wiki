@@ -47,6 +47,7 @@ Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to f
 
 To update the field use the Field Calculator (abacus button at top of attributes table).  
 
+Now fill GRMN_TYPE with:  
 CASE  
 WHEN "GRMN_TYPE_" = 'meeting_point' THEN 'SKI_CENTER'  
 WHEN "GRMN_TYPE_" = 'restaurant' THEN 'RESTAURANT_AMERICAN'  
