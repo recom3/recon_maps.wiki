@@ -12,10 +12,11 @@ Now a temp layer is created with all the pistes. Convert it to permanent, right 
 
 Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_:
 map_get(hstore_to_map ("other_tags") , 'piste:difficulty')
-other_tags is in format hstore (a format common to PostgreSQL and OSM).  
-To update the field use the Field Calculator (abacus button at top of attributes table).
+other_tags is in format hstore (a format common to PostgreSQL and OSM).
+  
+To update the field use the Field Calculator (abacus button at top of attributes table).  
 
-Now fill GRMN_TYPE with: 
+Now fill GRMN_TYPE with:  
 CASE   
 WHEN "GRMN_TYPE_" = 'novice' THEN 'GREEN_TRUNK'  
 WHEN "GRMN_TYPE_" = 'easy' THEN 'BLUE_TRUNK'  
@@ -42,7 +43,9 @@ BANK
 Select points from Layers (normally left bottom screen - Layers) Go to Process menu > Toolbox (CTRL + ALT + T) Now extract all the pistes from the layer to a new layer, in Toolbox > Vectorial selection > Extract by expression, use this expression:
 regexp_match( "other_tags",'amenity')>0
 
-Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_: map_get(hstore_to_map ("other_tags") , 'amenity') other_tags is in format hstore (a format common to PostgreSQL and OSM).
+Create 2 new fileds called GRMN_TYPE and GRMN_TYPE_ and use this expression to fill the second one GRMN_TYPE_: map_get(hstore_to_map ("other_tags") , 'amenity') other_tags is in format hstore (a format common to PostgreSQL and OSM).  
+
+To update the field use the Field Calculator (abacus button at top of attributes table).  
 
 CASE  
 WHEN "GRMN_TYPE_" = 'meeting_point' THEN 'SKI_CENTER'  
