@@ -28,15 +28,15 @@ Delete the field GRMN_TYPE_
 
 ## Generate POI's
 
-"SKI_CENTER"  
-"RESTAURANT_AMERICAN"  
-"PARKING"  
-"SCHOOL"  
-"INFORMATION"  
-"BAR"  
-"RESTROOM"  
-"HOTEL"  
-"BANK"  
+SKI_CENTER  
+RESTAURANT_AMERICAN  
+PARKING  
+SCHOOL  
+INFORMATION  
+BAR  
+RESTROOM  
+HOTEL  
+BANK  
 
 Select lines from Layers (normally left bottom screen - Layers) Go to Process menu > Toolbox (CTRL + ALT + T) Now extract all the pistes from the layer to a new layer, in Toolbox > Vectorial selection > Extract by expression, use this expression:
 regexp_match( "other_tags",'amenity')>0
@@ -67,5 +67,5 @@ TUNDRA
 URBAN_PARK  
 SKI_RESORT_RECT  
 
-regexp_match( "land_use",'winter_sports')>0  OR  
-regexp_match( "land_use",'forest')>0
+regexp_match( "landuse",'winter_sports')>0  OR  
+regexp_match( "landuse",'forest')>0
