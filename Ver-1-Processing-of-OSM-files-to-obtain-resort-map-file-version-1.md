@@ -90,3 +90,9 @@ ReconApps/MapData/resortinfo.db
 
 For that use the free program:  
 DB Browser for SQLite  
+
+## *Move to other place in order to test
+
+Use in qgis: Toolbox -> Vector Geometry
+
+To be able to test the map in your area.
