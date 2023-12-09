@@ -93,6 +93,8 @@ DB Browser for SQLite
 
 ## *Move to other place in order to test
 
-Use in qgis: Toolbox -> Vector Geometry
+Use in qgis: Toolbox -> Vector Geometry -> Translation
 
 To be able to test the map in your area.
+
+Suppose you are in 5&deg; longitude and the map you have produced is for 6&deg;. Then you have to apply a -1&deg; translation. 
