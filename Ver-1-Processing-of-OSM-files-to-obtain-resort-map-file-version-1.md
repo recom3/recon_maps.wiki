@@ -94,7 +94,7 @@ DB Browser for SQLite
 ## Additional considerations
 
 Maybe is possible to adjust fields to the exact types, so:  
-![image](https://github.com/recom3/recon_maps/assets/102611090/da33a65e-2c0e-46b2-beee-535baff4ee8d)
+![image](https://github.com/recom3/recon_maps/assets/102611090/b2a99901-3eeb-40be-9a02-3d44d0dbc593)
 
 ## *Move to other place in order to test
 
