@@ -91,6 +91,11 @@ ReconApps/MapData/resortinfo.db
 For that use the free program:  
 DB Browser for SQLite  
 
+## Additional considerations
+
+Maybe is possible to adjust fields to the exact types, so:  
+![image](https://github.com/recom3/recon_maps/assets/102611090/da33a65e-2c0e-46b2-beee-535baff4ee8d)
+
 ## *Move to other place in order to test
 
 Use in qgis: Toolbox -> Vector Geometry -> Translation
