@@ -94,7 +94,11 @@ DB Browser for SQLite
 ## Additional considerations
 
 Maybe is possible to adjust fields to the exact types, so:  
+For lines, areas:  
 ![image](https://github.com/recom3/recon_maps/assets/102611090/b2a99901-3eeb-40be-9a02-3d44d0dbc593)
+
+For points:  
+![image](https://github.com/recom3/recon_maps/assets/102611090/3f3b05ef-192e-49e7-a6c7-aa13e834a2a5)
 
 ## *Move to other place in order to test
 
