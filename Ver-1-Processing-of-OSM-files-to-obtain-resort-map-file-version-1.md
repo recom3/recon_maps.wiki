@@ -107,3 +107,13 @@ Use in qgis: Toolbox -> Vector Geometry -> Translation
 To be able to test the map in your area.
 
 Suppose you are in 5&deg; longitude and the map you have produced is for 6&deg;. Then you have to apply a -1&deg; translation. 
+
+## Still having issues with md5 checksum of the db file
+
+From the code in file AssetDB.java  
+
+`if(!md5Value.equalsIgnoreCase(mMapsFileMD5)) {(...)`
+
+It must be stored the checksum of the db file in the xml file.  
+
+
