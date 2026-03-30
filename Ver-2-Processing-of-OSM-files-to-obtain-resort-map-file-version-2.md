@@ -1,5 +1,9 @@
 The processing os OSM file to obtain Tiles for version 2 maps are done automatically by Uplink Desktop App.  
 
+Proceed to export with OSM: https://www.openstreetmap.org/export#map=14/61.31980/12.25640
+
+Then the exported file can be sync with Desktop Uplink App to the Google easily.
+
 Basically n number of tiles in a gzip format will be produced from the osm exported file.  
 
 Here will be detailed some of the used mappings.  
